@@ -1,0 +1,8 @@
+# Light, high-contrast terminal
+font-family = JetBrains Mono
+font-style = Medium
+font-size = 14
+font-thicken = true
+foreground = #000000
+background = #FFFFFF
+cursor-color = #000000
